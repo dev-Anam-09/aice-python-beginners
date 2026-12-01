@@ -1,0 +1,10 @@
+name = input("Enter student name: ").strip().title()
+country = input("Enter home country: ").strip().title()
+age = int(input("Enter age: "))
+gpa = float(input("Enter GPA: "))
+
+print("\n=== REGISTRATION SUMMARY ===")
+print(f"Name:    {name}")
+print(f"Country: {country}")
+print(f"Age:     {age} years old")
+print(f"GPA:     {gpa:.2f}")
